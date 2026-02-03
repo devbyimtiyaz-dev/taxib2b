@@ -1,0 +1,292 @@
+/* ================= ROOT THEME ================= */
+:root {
+  --green: #138a63;
+  --green-dark: #0f6b56;
+  --light: #f6fbf9;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --muted: #64748b;
+}
+
+/* ================= PAGE HEADER ================= */
+.page-header {
+  background: var(--light);
+  padding: 80px 0 60px;
+  text-align: center;
+}
+.page-header h1 {
+  font-size: 38px;
+  font-weight: 800;
+  color: var(--text);
+}
+.page-header p {
+  max-width: 700px;
+  margin: 12px auto 0;
+  color: var(--muted);
+}
+
+/* ================= LAYOUT ================= */
+.registration-section {
+  padding: 70px 0;
+}
+
+/* LEFT INFO BOX */
+.info-box {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 26px;
+}
+.info-box h5 {
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+.info-box ul {
+  padding-left: 0;
+  list-style: none;
+}
+.info-box li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: var(--muted);
+}
+.info-box li i {
+  color: var(--green);
+}
+
+/* ================= FORM CARD ================= */
+.form-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 32px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+}
+
+/* ================= STEPPER ================= */
+.stepper {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+.step {
+  text-align: center;
+  flex: 1;
+  position: relative;
+}
+.step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 22px;
+  right: -50%;
+  width: 100%;
+  height: 2px;
+  background: var(--border);
+}
+.step.active:not(:last-child)::after {
+  background: var(--green);
+}
+.step-circle {
+  width: 44px;
+  height: 44px;
+  margin: 0 auto 8px;
+  border-radius: 50%;
+  background: #eef2f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-size: 18px;
+}
+.step.active .step-circle {
+  background: var(--green);
+  color: #fff;
+}
+.step span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* ================= STEP TITLES ================= */
+.step-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 28px;
+  color: var(--text);
+}
+
+/* ================= FORM ELEMENTS ================= */
+.form-label {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.form-control,
+.form-select {
+  height: 48px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  padding: 10px 14px;
+}
+
+.form-control:focus,
+.form-select:focus,
+textarea:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px rgba(19, 138, 99, 0.12);
+}
+
+/* TEXTAREA */
+textarea {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  padding: 12px 14px;
+  resize: none;
+}
+
+/* ================= VEHICLE TYPES (INPUT NOT SELECT) ================= */
+.vehicle-types {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.vehicle-types label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+.vehicle-types input:checked + span {
+  color: var(--green);
+}
+.vehicle-types label:hover {
+  border-color: var(--green);
+}
+
+/* ================= BUTTONS ================= */
+.btn-next {
+  background: var(--green) !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  padding: 12px 26px !important;
+  border-radius: 14px !important;
+  border: none !important;
+}
+.btn-next:hover {
+  background: var(--green-dark) !important;
+}
+
+.btn-prev {
+  border: 2px solid var(--green) !important;
+  color: var(--green) !important;
+  background: transparent !important;
+  font-weight: 600 !important;
+  padding: 12px 26px !important;
+  border-radius: 14px !important;
+}
+.btn-prev:hover {
+  background: var(--green);
+  color: #fff;
+}
+
+/* SUBMIT BUTTON */
+.btn-submit {
+  background: linear-gradient(135deg, #ff9800, #ff7a00);
+  color: #fff;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 14px;
+  border: none;
+}
+
+/* ================= STEP VISIBILITY ================= */
+.step-content {
+  display: none;
+}
+.step-content.active {
+  display: block;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 991px) {
+  .stepper {
+    gap: 12px;
+  }
+  .step:not(:last-child)::after {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header h1 {
+    font-size: 30px;
+  }
+  .form-card {
+    padding: 24px;
+  }
+}
+/* ===== STEP 4 DOCUMENTS ===== */
+.step-title {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.document-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.document-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.document-item i {
+  font-size: 18px;
+  color: var(--green);
+}
+
+/* Agreement box */
+.agreement-box {
+  background: #eefaf5;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 14px;
+}
+
+.agreement-box a {
+  color: var(--green);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Submit button */
+.btn-submit {
+  background: linear-gradient(135deg, #ff9800, #ff7a00);
+  color: #fff;
+  border-radius: 14px;
+  padding: 10px 26px;
+  font-weight: 800;
+  border: none;
+}

@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vendor Registration | TaxiRoute.pro</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/vendor-registration.css">
+</head>
+    <!--  Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!--  Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+</head>
+
+<body>
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <div class="logo-icon">🚖</div>
+      <span class="logo-text">TaxiRoute<span>.pro</span></span>
+    </a>
+
+    <!-- Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact Us</a>
+        </li>
+      </ul>
+
+      <!-- CTA Buttons -->
+      <div class="d-flex gap-2 nav-cta">
+        <a href="#" class="btn btn-vendor">Become a Vendor</a>
+        <a href="#" class="btn btn-book">Book Now</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- ===== HEADER ===== -->
+<section class="page-header">
+  <span class="badge rounded-pill bg-success-subtle text-success mb-3">Vendor Registration</span>
+  <h1>Grow Your Taxi Business With Us</h1>
+  <p>Join India’s largest B2B taxi booking platform and get access to verified corporate clients.</p>
+</section>
+
+<!-- ===== REGISTRATION ===== -->
+<section class="registration-section">
+<div class="container">
+<div class="row g-4">
+
+<!-- LEFT INFO -->
+<div class="col-lg-4">
+  <div class="info-box">
+    <h5>Why Partner With Us?</h5>
+    <ul>
+      <li><i class="bi bi-check-circle-fill"></i> Access to 500+ corporate clients</li>
+      <li><i class="bi bi-check-circle-fill"></i> No commission on first 10 bookings</li>
+      <li><i class="bi bi-check-circle-fill"></i> Verified vendor badge</li>
+      <li><i class="bi bi-check-circle-fill"></i> Priority listing in search results</li>
+      <li><i class="bi bi-check-circle-fill"></i> 24/7 vendor support</li>
+      <li><i class="bi bi-check-circle-fill"></i> Easy dashboard management</li>
+    </ul>
+    <div class="mt-3 p-3 rounded bg-success-subtle text-success fw-semibold">
+      50,000+ trips facilitated every month
+    </div>
+  </div>
+</div>
+
+<!-- RIGHT FORM -->
+<div class="col-lg-8">
+<div class="form-card">
+
+<!-- STEPPER -->
+<div class="stepper">
+  <div class="step active"><div class="step-circle"><i class="bi bi-building"></i></div><span>Business Info</span></div>
+  <div class="step"><div class="step-circle"><i class="bi bi-person"></i></div><span>Contact</span></div>
+  <div class="step"><div class="step-circle"><i class="bi bi-car-front"></i></div><span>Vehicle</span></div>
+  <div class="step"><div class="step-circle"><i class="bi bi-file-earmark"></i></div><span>Documents</span></div>
+</div>
+
+<!-- ================= STEP 1 : BUSINESS INFO ================= -->
+<div class="step-content active">
+
+  <h4 class="step-title">Business Information</h4>
+
+  <!-- Business Name -->
+  <div class="mb-4">
+    <label class="form-label">Business Name *</label>
+    <input
+      type="text"
+      class="form-control custom-input"
+      placeholder="Enter your business name"
+    />
+  </div>
+
+  <!-- Business Type + City -->
+  <div class="row g-4 mb-4">
+    <div class="col-md-6">
+      <label class="form-label">Business Type *</label>
+      <select class="form-select custom-input">
+        <option selected disabled>Select type</option>
+        <option>Individual</option>
+        <option>Proprietorship</option>
+        <option>Private Limited</option>
+      </select>
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label">City *</label>
+      <select class="form-select custom-input">
+        <option selected disabled>Select city</option>
+        <option>Delhi</option>
+        <option>Mumbai</option>
+        <option>Bangalore</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Business Address -->
+  <div class="mb-4">
+    <label class="form-label">Business Address *</label>
+    <textarea
+      class="form-control custom-textarea"
+      rows="4"
+      placeholder="Enter complete business address"
+    ></textarea>
+  </div>
+
+  <!-- GST + Years -->
+  <div class="row g-4">
+    <div class="col-md-6">
+      <label class="form-label">GST Number (Optional)</label>
+      <input
+        type="text"
+        class="form-control custom-input"
+        placeholder="22AAAAA0000A1Z5"
+      />
+    </div>
+
+    <div class="col-md-6">
+      <label class="form-label">Years in Business *</label>
+      <select class="form-select custom-input">
+        <option selected disabled>Select</option>
+        <option>0–1 Years</option>
+        <option>1–3 Years</option>
+        <option>3–5 Years</option>
+        <option>5+ Years</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Button -->
+  <div class="mt-5 text-end">
+    <button class="btn btn-next" onclick="nextStep()">
+      Next <i class="bi bi-arrow-right"></i>
+    </button>
+  </div>
+
+</div>
+
+
+<!-- ================= STEP 2 : CONTACT DETAILS ================= -->
+<div class="step-content">
+
+  <h4 class="step-title">Contact Details</h4>
+
+  <div class="row g-4">
+
+    <!-- Contact Person -->
+    <div class="col-md-6">
+      <label class="form-label">Contact Person Name *</label>
+      <input
+        type="text"
+        class="form-control custom-input"
+        placeholder="Full name"
+      />
+    </div>
+
+    <!-- Designation -->
+    <div class="col-md-6">
+      <label class="form-label">Designation *</label>
+      <input
+        type="text"
+        class="form-control custom-input"
+        placeholder="e.g. Owner, Manager"
+      />
+    </div>
+
+    <!-- Phone -->
+    <div class="col-md-6">
+      <label class="form-label">Phone Number *</label>
+      <input
+        type="tel"
+        class="form-control custom-input"
+        placeholder="+91 98765 43210"
+      />
+    </div>
+
+    <!-- WhatsApp -->
+    <div class="col-md-6">
+      <label class="form-label">WhatsApp Number</label>
+      <input
+        type="tel"
+        class="form-control custom-input"
+        placeholder="+91 98765 43210"
+      />
+    </div>
+
+    <!-- Email -->
+    <div class="col-12">
+      <label class="form-label">Email Address *</label>
+      <input
+        type="email"
+        class="form-control custom-input"
+        placeholder="business@example.com"
+      />
+    </div>
+
+  </div>
+
+  <!-- Buttons -->
+  <div class="d-flex justify-content-between mt-5">
+    <button class="btn btn-prev" onclick="prevStep()">
+      ← Previous
+    </button>
+    <button class="btn btn-next" onclick="nextStep()">
+      Next <i class="bi bi-arrow-right"></i>
+    </button>
+  </div>
+
+</div>
+
+
+<!-- ================= STEP 3 : VEHICLE INFORMATION ================= -->
+<div class="step-content">
+
+  <h4 class="step-title">Vehicle Information</h4>
+
+  <div class="row g-4">
+
+    <!-- Total Fleet Size -->
+    <div class="col-md-6">
+      <label class="form-label">Total Fleet Size *</label>
+      <select class="form-select custom-input">
+        <option value="">Select</option>
+        <option>1–5 Vehicles</option>
+        <option>6–10 Vehicles</option>
+        <option>11–25 Vehicles</option>
+        <option>25+ Vehicles</option>
+      </select>
+    </div>
+
+    <!-- Vehicle Types -->
+    <div class="col-md-6">
+      <label class="form-label d-block">Vehicle Types Available *</label>
+
+      <div class="vehicle-types mt-2">
+        <label>
+          <input type="checkbox" />
+          Sedan
+        </label>
+
+        <label>
+          <input type="checkbox" />
+          SUV
+        </label>
+
+        <label>
+          <input type="checkbox" />
+          Tempo Traveller
+        </label>
+      </div>
+    </div>
+
+    <!-- Routes You Serve -->
+    <div class="col-12">
+      <label class="form-label">Routes You Serve *</label>
+      <textarea
+        class="form-control custom-textarea"
+        rows="4"
+        placeholder="e.g., Delhi to Haridwar, Delhi to Agra, Delhi to Jaipur"
+      ></textarea>
+    </div>
+
+  </div>
+
+  <!-- Buttons -->
+  <div class="d-flex justify-content-between mt-5">
+    <button class="btn btn-prev" onclick="prevStep()">
+      ← Previous
+    </button>
+
+    <button class="btn btn-next" onclick="nextStep()">
+      Next <i class="bi bi-arrow-right"></i>
+    </button>
+  </div>
+
+</div>
+
+
+<!-- ================= STEP 4 : DOCUMENTS ================= -->
+<div class="step-content">
+
+  <h4 class="step-title">Documents (Upload Later)</h4>
+
+  <p class="text-muted mb-4">
+    The following documents will be required for verification.
+    You can upload them later from your dashboard.
+  </p>
+
+  <!-- Document List -->
+  <div class="document-list mb-4">
+
+    <div class="document-item">
+      <i class="bi bi-file-earmark-text"></i>
+      Business Registration Certificate
+    </div>
+
+    <div class="document-item">
+      <i class="bi bi-file-earmark-text"></i>
+      GST Certificate (if applicable)
+    </div>
+
+    <div class="document-item">
+      <i class="bi bi-file-earmark-text"></i>
+      Vehicle RC (Registration Certificate)
+    </div>
+
+    <div class="document-item">
+      <i class="bi bi-file-earmark-text"></i>
+      Vehicle Insurance
+    </div>
+
+    <div class="document-item">
+      <i class="bi bi-file-earmark-text"></i>
+      Driver License
+    </div>
+
+    <div class="document-item">
+      <i class="bi bi-file-earmark-text"></i>
+      Vehicle Fitness Certificate
+    </div>
+
+  </div>
+
+  <!-- Agreement -->
+  <div class="agreement-box mb-4">
+    <label class="form-check-label d-flex gap-2 align-items-start">
+      <input type="checkbox" class="form-check-input mt-1">
+      <span>
+        I agree to the <a href="#">Terms of Service</a> and
+        <a href="#">Privacy Policy</a>. I confirm that all information
+        provided is accurate and I am authorized to register this business.
+      </span>
+    </label>
+  </div>
+
+  <!-- Buttons -->
+  <div class="d-flex justify-content-between">
+    <button class="btn btn-prev" onclick="prevStep()">
+      ← Previous
+    </button>
+
+    <button class="btn btn-submit">
+      Submit Registration <i class="bi bi-arrow-right"></i>
+    </button>
+  </div>
+
+</div>
+
+
+</div>
+</div>
+
+</div>
+</div>
+</section>
+<!-- footer -->
+ <footer class="site-footer">
+  <div class="container">
+
+    <!-- TOP FOOTER -->
+    <div class="row gy-4">
+
+      <!-- Brand -->
+      <div class="col-lg-4">
+        <div class="footer-brand">
+          <div class="logo">
+            <i class="bi bi-car-front-fill"></i>
+          </div>
+          <span>TaxiRoute<span>.pro</span></span>
+        </div>
+
+        <p class="footer-desc">
+          India's leading B2B taxi booking platform connecting businesses
+          with verified vendors across 100+ routes.
+        </p>
+
+        <div class="footer-location">
+          <i class="bi bi-geo-alt"></i>
+          New Delhi, India
+        </div>
+      </div>
+
+      <!-- Popular Routes -->
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-title">Popular Routes</h6>
+        <ul class="footer-links">
+          <li><a href="#">Delhi to Haridwar Taxi</a></li>
+          <li><a href="#">Delhi to Agra Taxi</a></li>
+          <li><a href="#">Delhi to Jaipur Taxi</a></li>
+          <li><a href="#">Mumbai to Pune Taxi</a></li>
+          <li><a href="#">Bangalore to Mysore Taxi</a></li>
+        </ul>
+      </div>
+
+      <!-- Taxi Categories -->
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-title">Taxi Categories</h6>
+        <ul class="footer-links">
+          <li><a href="#">Sedan Taxis</a></li>
+          <li><a href="#">SUV Taxis</a></li>
+          <li><a href="#">Tempo Traveller</a></li>
+          <li><a href="#">Become a Vendor</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="col-lg-2">
+        <h6 class="footer-title">Contact Us</h6>
+
+        <div class="footer-contact">
+          <i class="bi bi-telephone"></i>
+          +91 98765 43210
+        </div>
+
+        <div class="footer-contact">
+          <i class="bi bi-envelope"></i>
+          business@taxiroute.pro
+        </div>
+
+        <div class="footer-hours">
+          Working Hours: 24/7 Support
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Divider -->
+    <hr class="footer-divider">
+
+    <!-- BOTTOM FOOTER -->
+    <div class="footer-bottom">
+      <p>© 2024 TaxiRoute.pro. All rights reserved.</p>
+
+      <div class="footer-policy">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+ <!--  Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="./js/script.js"></script>
+<script>
+let currentStep = 0;
+const steps = document.querySelectorAll(".step-content");
+const stepIcons = document.querySelectorAll(".step");
+
+function showStep(index){
+  steps.forEach(s => s.classList.remove("active"));
+  stepIcons.forEach(s => s.classList.remove("active"));
+  steps[index].classList.add("active");
+  stepIcons[index].classList.add("active");
+}
+function nextStep(){
+  if(currentStep < steps.length-1){ currentStep++; showStep(currentStep); }
+}
+function prevStep(){
+  if(currentStep > 0){ currentStep--; showStep(currentStep); }
+}
+</script>
+
+</body>
+</html>

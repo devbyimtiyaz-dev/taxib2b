@@ -1,0 +1,176 @@
+/* ================= THEME ================= */
+:root {
+  --green:#138a63;
+  --green-dark:#0f6b56;
+  --light:#f6fbf9;
+  --text-dark:#0f172a;
+  --text-muted:#64748b;
+}
+
+/* ================= BASE ================= */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--text-dark);
+}
+
+/* ================= HEADER ================= */
+.route-header {
+  background: var(--light);
+  padding: 80px 0;
+}
+
+.route-header h1 {
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.route-header p {
+  max-width: 760px;
+  color: var(--text-muted);
+  margin-top: 12px;
+}
+
+.route-meta {
+  display: flex;
+  gap: 18px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.meta-box {
+  background:#fff;
+  border:1px solid #e2e8f0;
+  padding:12px 18px;
+  border-radius:14px;
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+/* ================= FORM ================= */
+.route-form {
+  background:#fff;
+  padding:32px;
+  border-radius:22px;
+  border:1px solid #e2e8f0;
+  box-shadow:0 20px 40px rgba(0,0,0,0.05);
+}
+
+.route-form h5 {
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.form-control {
+  height:46px;
+  border-radius:12px;
+}
+
+.submit-btn {
+  background:var(--green);
+  color:#fff;
+  border:none;
+  border-radius:14px;
+  padding:12px;
+  font-weight:700;
+}
+
+/* ================= CONTENT ================= */
+.section {
+  padding:80px 0;
+}
+
+.section h3 {
+  font-weight:800;
+  margin-bottom:16px;
+}
+
+.section p {
+  color:var(--text-muted);
+  line-height:1.75;
+}
+
+.section ul li {
+  color:var(--text-muted);
+  margin-bottom:8px;
+}
+
+/* ================= VENDORS ================= */
+.vendor-card {
+  background:#fff;
+  border-radius:22px;
+  padding:26px;
+  border:1px solid #e2e8f0;
+  transition:all .3s ease;
+  height:100%;
+}
+
+.vendor-card:hover {
+  transform:translateY(-6px);
+  border-color:var(--green);
+  box-shadow:0 25px 50px rgba(19,138,99,.15);
+}
+
+.vendor-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:12px;
+}
+
+.vendor-name {
+  font-weight:800;
+  font-size:18px;
+}
+
+.vendor-rating {
+  font-size:14px;
+  color:var(--green);
+  font-weight:700;
+}
+
+.vendor-desc {
+  font-size:14px;
+  color:var(--text-muted);
+  margin-bottom:16px;
+}
+
+.vendor-tags span {
+  background:#e7f6ef;
+  color:var(--green);
+  font-size:12px;
+  padding:4px 10px;
+  border-radius:20px;
+  margin-right:6px;
+}
+
+.vendor-actions {
+  display:flex;
+  gap:10px;
+  margin-top:20px;
+}
+
+.vendor-actions a {
+  flex:1;
+  text-align:center;
+  padding:10px;
+  border-radius:12px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.btn-call {
+  background:linear-gradient(135deg,#ff9800,#ff7a00);
+  color:#fff;
+}
+
+.btn-site {
+  background:var(--green);
+  color:#fff;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  .route-header h1 { font-size:30px; }
+}
